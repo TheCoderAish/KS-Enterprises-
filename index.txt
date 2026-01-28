@@ -1,0 +1,294 @@
+
+
+
+# HEADER
+
+
+
+
+alt = Homeverse logo
+
+aria-label = Close Menu
+
+
+Home
+
+
+
+
+
+
+aria-label = Search
+
+
+
+aria-label = Profile
+<ion-icon name="person-outline"></ion-icon>
+Profile
+
+aria-label = 
+<ion-icon name="cart-outline"></ion-icon>
+Cart
+
+aria-label = 
+<ion-icon name="-outline"></ion-icon>
+
+
+
+
+# HERO
+
+
+
+
+
+
+
+
+
+alt = 
+
+
+
+# ABOUT
+
+alt = 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#SERVICE
+
+
+
+
+
+alt = 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#PROPERTY
+
+
+
+
+alt = 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+For Sales
+
+alt = Modern Apartments
+Modern Apartments
+
+alt = Comfortable Apartment
+Comfortable Apartment
+
+alt = Luxury villa in Rego Park
+Luxury villa in Rego Park
+
+
+
+# FEATURES
+
+Our Aminities
+
+Building Aminities
+
+<ion-icon name="car-sport-outline"></ion-icon>
+Parking Space
+
+<ion-icon name="arrow-forward-outline"></ion-icon>
+
+<ion-icon name="water-outline"></ion-icon>
+Swimming Pool
+
+<ion-icon name="shield-checkmark-outline"></ion-icon>
+Private Security
+
+<ion-icon name="fitness-outline"></ion-icon>
+Medical Center
+
+<ion-icon name="library-outline"></ion-icon>
+Library Area
+
+<ion-icon name="bed-outline"></ion-icon>
+King Size Beds
+
+<ion-icon name="home-outline"></ion-icon>
+Smart Homes
+
+<ion-icon name="football-outline"></ion-icon>
+Kid’s Playland
+
+
+
+# BLOG
+
+News & Blogs
+
+Leatest News Feeds
+
+alt = The Most Inspiring Interior Design Of 2021
+
+<ion-icon name="person"></ion-icon>
+by: Admin
+
+<ion-icon name="pricetags"></ion-icon>
+Interior
+
+The Most Inspiring Interior Design Of 2021
+
+<ion-icon name="calendar"></ion-icon>
+Apr 27, 2022
+
+Read More
+
+
+alt = Recent Commercial Real Estate Transactions
+
+Estate
+
+Recent Commercial Real Estate Transactions
+
+
+alt = Renovating a Living Room? Experts Share Their Secrets
+
+Room
+
+Renovating a Living Room? Experts Share Their Secrets
+
+
+
+# CTA
+
+Looking for a dream home?
+
+We can help you realize your dream of a new home
+
+Explore Properties
+<ion-icon name="arrow-forward-outline"></ion-icon>
+
+
+
+# FOOTER
+
+alt = Homeverse logo
+
+Lorem Ipsum is simply dummy text of the and typesetting industry. Lorem Ipsum is dummy text of the printing.
+
+<ion-icon name="location-outline"></ion-icon>
+Brooklyn, New York, United States
+
+<ion-icon name="call-outline"></ion-icon>
++0123-456789
+
+<ion-icon name="mail-outline"></ion-icon>
+contact@homeverse.com
+
+<ion-icon name="logo-facebook"></ion-icon>
+<ion-icon name="logo-twitter"></ion-icon>
+<ion-icon name="logo-linkedin"></ion-icon>
+<ion-icon name="logo-youtube"></ion-icon>
+
+Company
+
+About
+Blog
+All Products
+Locations Map
+FAQ
+Contact us
+
+Services
+
+Order tracking
+Wish List
+Login
+My account
+Terms & Conditions
+Promotional Offers
+
+Customer Care
+
+Login
+My account
+Wish List
+Order tracking
+FAQ
+Contact us
+
+&copy; 2022 codewithsadee. All Rights Reserved
+
+
+
+# GO TO TOP
+
+<ion-icon name="chevron-up-outline"></ion-icon>
